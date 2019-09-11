@@ -22,11 +22,11 @@ Media corporations have near-limitless power to enforce fiat narratives using ta
 * Limiting the scope of discussion (“Democrat vs. Republican”)
 * Astroturfing (paying people to imitate a grassroots movement)
 * Distributing airtime (B of free airtime to Donald Trump in 2016)
-* Sponsoring entertainment and media (CIA involvement in media)
+* Sponsoring entertainment and media ([CIA involvement in media](http://www.carlbernstein.com/magazine_cia_and_media.php))
 * Great firewalls (China)
-* Banning media outlets (Facebook and Twitter)
-* Interrupting members of US Congress to cover Justin Bieber (Video)
-* Scripting local news on a national scale (Video)
+* Banning media outlets ([Facebook](https://www.theguardian.com/technology/2018/oct/16/facebook-political-activism-pages-inauthentic-behavior-censorship) and Twitter)
+* Interrupting members of US Congress to cover Justin Bieber ([Video](https://www.youtube.com/watch?v=GH68bSJXGE8))
+* Scripting local news on a national scale ([Video](https://youtu.be/hWLjYJ4BzvI))
 * many more
 
 No amount of public outcry or reasoned dissent can change fiat narratives if doing so would threaten the power of their issuers.
