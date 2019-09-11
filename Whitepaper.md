@@ -1,3 +1,19 @@
+# Table of Contents
+
+  * [Ideological risk management](#ideological-risk-management)
+  * [What is an idea market?](#what-is-an-idea-market-)
+    + [A protocol for ideological risk management](#a-protocol-for-ideological-risk-management)
+    + [Types of idea markets](#types-of-idea-markets)
+  * [The first idea market](#the-first-idea-market)
+- [FAQ](#faq)
+    + [What do idea markets measure, exactly?](#what-do-idea-markets-measure--exactly-)
+    + [What’s the value of measuring “perceived” truth?](#what-s-the-value-of-measuring--perceived--truth-)
+    + [Is this like a prediction market?](#is-this-like-a-prediction-market-)
+    + [What’s to prevent pump-and-dumps?](#what-s-to-prevent-pump-and-dumps-)
+    + [Won’t idea markets allow people to manipulate narratives directly?](#won-t-idea-markets-allow-people-to-manipulate-narratives-directly-)
+  * [Conclusion](#conclusion)
+
+
 Centralized media institutions create “fiat narratives” by forcing self-serving interpretations of reality on the public. **In the same way that fiat currencies are valuable only because governments say they are, fiat narratives are true only because media corporations say they are.**
 
 Media corporations have near-limitless power to enforce fiat narratives using tactics like these:
