@@ -107,7 +107,7 @@ Therefore, it seems necessary to create independent markets for different purpos
 * Long-term questions — For example, “What is the best approach to mitigating climate change?” This would allow consensus-building for the most effective actions to take at both individual and institutional levels.
 
 
-## The first idea market
+# The platform
 The MVP will be a Publication market.
 ![](https://miro.medium.com/max/2508/1*cKTML9yiTAqqgG0SlfhQXg.png)
 
@@ -191,4 +191,6 @@ Idea markets are a protocol for killing bad ideas. They are are therefore the on
 
 > The important thing is to establish a political climate of opinion which will make it politically profitable for the wrong people to do the right thing.” ― Milton Friedman
 
-Still have questions? Check out our interview on the Village Global podcast with Erik Torenberg, here: https://www.breaker.audio/venture-stories/e/48946488
+# Press
+
+Interview on Village Global podcast with Erik Torenberg: https://www.breaker.audio/venture-stories/e/48946488
