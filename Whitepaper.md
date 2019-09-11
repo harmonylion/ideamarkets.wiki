@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [Introduction](#introduction)
   * [Ideological risk management](#ideological-risk-management)
   * [What is an idea market?](#what-is-an-idea-market-)
     + [A protocol for ideological risk management](#a-protocol-for-ideological-risk-management)
@@ -12,7 +13,7 @@
     + [What’s to prevent pump-and-dumps?](#what-s-to-prevent-pump-and-dumps-)
     + [Won’t idea markets allow people to manipulate narratives directly?](#won-t-idea-markets-allow-people-to-manipulate-narratives-directly-)
   * [Conclusion](#conclusion)
-
+# Introduction
 
 Centralized media institutions create “fiat narratives” by forcing self-serving interpretations of reality on the public. **In the same way that fiat currencies are valuable only because governments say they are, fiat narratives are true only because media corporations say they are.**
 
