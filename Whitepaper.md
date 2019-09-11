@@ -1,0 +1,177 @@
+Centralized media institutions create “fiat narratives” by forcing self-serving interpretations of reality on the public. **In the same way that fiat currencies are valuable only because governments say they are, fiat narratives are true only because media corporations say they are.**
+
+Media corporations have near-limitless power to enforce fiat narratives using tactics like these:
+
+* Limiting the scope of discussion (“Democrat vs. Republican”)
+* Astroturfing (paying people to imitate a grassroots movement)
+* Distributing airtime (B of free airtime to Donald Trump in 2016)
+* Sponsoring entertainment and media (CIA involvement in media)
+* Great firewalls (China)
+* Banning media outlets (Facebook and Twitter)
+* Interrupting members of US Congress to cover Justin Bieber (Video)
+* Scripting local news on a national scale (Video)
+* many more
+
+No amount of public outcry or reasoned dissent can change fiat narratives if doing so would threaten the power of their issuers.
+
+In the same way that Bitcoin allows people to transact without trusting banks and governments to manage fiat currency, **a decentralized market that measures the perceived value of ideas** allows people to define reality without trusting fiat narratives created by centralized media and other reality-defining institutions.
+
+## Ideological risk management
+Pascal’s Wager is one of the most famous examples of beliefs being regarded as bets.
+
+![](https://miro.medium.com/max/1932/1*LTkICqVskVQa0SPQCKu38A.jpeg)
+Pascal argues in favor of a belief in God due to its high reward and low risk, and to the high risk and low reward of its alternative.
+
+In one way or another, all beliefs work this way — when we “bet on” a belief, we expect to be rewarded more for holding that belief than we would for betting on an alternative.
+
+Typically, the risks involved in betting on a belief are primarily personal and social:
+
+* “Will my community still accept me if I contradict their beliefs?”
+* “I’ve been saying x on social media, how embarrassing would it be if I started saying y?”
+* “If I believed something else, who would I even be?”
+
+Research on [numeracy](https://www.motherjones.com/politics/2013/09/new-study-politics-makes-you-innumerate/), [cult behavior](https://en.wikipedia.org/wiki/When_Prophecy_Fails), [science denial](https://www.motherjones.com/politics/2011/04/denial-science-chris-mooney/), and [scientific suppression](https://www.bmartin.cc/pubs/16hai/Delborne.html) shows people tend to be far more concerned with issues like the above than with whether their beliefs are accurate.
+
+This is normal and natural, but it’s no secret that humans are lousy belief-investors. We do not manage “ideological risk” well at all.
+
+> “Rationality is risk management; nothing more.” — Nassim Nicholas Taleb
+
+To achieve collective “rationality,” therefore, we need a ***mechanism for collective ideological risk management — an idea market*** that uses financial structures to assign value to ideas, propositions, and narratives about how the world works.
+
+Introducing financial risks and rewards to “belief betting” alters the risk/reward calculus for decision-making about beliefs. Not only do financial markets codify what “deciding what to believe” means (making a bet), they provide a common incentive that rewards better thinking and punishes worse thinking.
+
+## What is an idea market?
+Idea markets use investment to establish credibility for ideas and narratives without trusting a centralized third party.
+
+### A protocol for ideological risk management
+While hopefully idea markets make intuitive sense, one metaphor may resonate more than another. So here are a bunch to choose from:
+
+* A protocol for the battlefield of ideas
+* A protocol for trustless credibility
+* A protocol for defining reality without media corporations
+* A protocol for harnessing greed to empower curiosity
+* A protocol for capturing the value of obscure genius
+* A protocol for perpetual scientific and cultural revolution
+* A protocol for killing bad ideas
+* A protocol for rendering propaganda powerless
+* A protocol for making credibility harder to achieve by force than by merit
+* A protocol for using price discovery to advance discovery
+* A protocol for creating high-quality common knowledge
+* A perpetual global dashboard for sincere belief
+* An authority without authorities
+
+**An intellectual gold mine**
+
+Idea markets allow investors to profit by identifying and popularizing under-appreciated ideas. (I call this venture philosophy.)
+
+Since anyone can participate, an “intellectual gold rush” will occur, as millions of people comb the internet to find obscure geniuses and usher them into the spotlight.
+
+**A scientific and cultural revolution engine**
+
+Kuhn’s _Structure of Scientific Revolutions_ argues that scientific progress is incremental most of the time — only occasionally do we participate in revolutionary science, in which discoveries are made that change our fundamental assumptions about the world.
+
+Idea markets crowdsource a continuous renewal of our fundamental assumptions about the world, enabling an environment of perpetual scientific and cultural revolution.
+
+William Gibson wrote, “The future is here; it just isn’t evenly distributed yet.” Idea markets are future-distributors.
+
+**A global ideological immune system**
+
+By making it profitable to identify under-appreciated ideas, idea markets in turn make it expensive to promote ideas that can’t stand on their own merits — propaganda and false narratives.
+
+Corporate and governmental interests will need to continually spend money to artificially inflate the value of a false narrative, and with each passing day the reward to people who convincingly replace or refute it will increase. Thus, weak narratives and propaganda are doomed to crumble.
+
+### Types of idea markets
+It might be confusing to judge the value of a wise tweet against a breakthrough scientific paper on an “all-inclusive” idea market.
+
+Therefore, it seems necessary to create independent markets for different purposes. Several come immediately to mind:
+
+* Publications — A market comparing existing publications. This way, the public can determine which outlets do the best job of addressing our actual concerns with empathy and respect toward a wide variety of viewpoints. Also, determine which outlets are the most trustworthy sources of short-term and breaking news. (see photo in last section)
+* Tweets — A market that compares all submitted tweets against one another. This allows all of humanity to benefit from the wisest of us, no matter how obscure.
+* Long-term questions — For example, “What is the best approach to mitigating climate change?” This would allow consensus-building for the most effective actions to take at both individual and institutional levels.
+
+
+## The first idea market
+The MVP will be a Publication market.
+![](https://miro.medium.com/max/2508/1*cKTML9yiTAqqgG0SlfhQXg.png)
+
+While substantial interest can be earned by buying a top token, this potential gain is tempered by the fact the token’s value must persist in the face of competition for long enough that such interest will accrue before the token price decreases.
+
+Portis.io is built-in so that even the non-crypto-initiated can sign up with an email address and fund their wallets using a debit card. All tokens are priced in USD/DAI for ease.
+User journey:
+User submits link to publication home domain (“nytimes.com”)
+Bonding curve token established for that particular publication
+Users buy/sell tokens for each publication; publications ranked by USD market cap
+The platform:
+The platform locks deposited funds in Compound Finance, which then earn daily interest. (sort of like pooltogether.us)
+90% of the daily interest earned by the locked funds is shared with holders of the top tokens according to market cap. This gives the tokens themselves potential value beyond speculation. 10% will be held by the platform for repayment of investors, as well as development and marketing.
+
+# FAQ
+
+### What do idea markets measure, exactly?
+Idea markets measure the
+* current
+* perceived
+* usefulness
+of an idea or a narrative.
+
+**Current:** That the Earth moves ‘round the sun would have been very exciting and disruptive 400 years ago, not so much today.
+
+**Perceived:** Idea markets operate on the assumption that discovering important “truths” with any kind of finality is impossible. Idea markets, like science, share the principle that all discovery is tentative, pending improvements.
+
+**Usefulness:** An idea market investment asserts that an idea is worthy of increased attention. Profitability is proportionate to how many others come to agree with you over time.
+
+### What’s the value of measuring “perceived” truth?
+
+> What gets measured gets managed. — Peter F. Drucker
+
+Measuring perceived truths allows us to collectively manage the zeitgeist, rather than have it managed for us by centralized interests.
+
+The purpose of idea markets is not to fully eradicate falsehoods or forcefully prevent them from achieving prominence. It’s to _create a game that over time rewards billions of people for managing truth responsibly_ instead of dozens of people for abusing it.
+
+(Replace “truth” with “money” in that last sentence and you get the purpose of Bitcoin.)
+
+### Is this like a prediction market?
+
+The intent is entirely different. Prediction markets reward people who predict the outcomes of events. They close at a specific moment, and require an oracle to testify to the outcome.
+
+Idea markets reward people who identify useful information. They operate in perpetuity, and on the assumption that determining important “truths” with finality is impossible. They therefore need no oracle to decide who is “right.” The market decides over time.
+
+The purpose of an idea market is to make quality a requirement for popularity instead of an obstacle to it.
+
+![](https://miro.medium.com/max/3768/1*x8nXY__AkWM6EM4PYSMNFQ.png)
+
+### What’s to prevent pump-and-dumps?
+
+Two conditions allow pump-and-dumps to succeed. Idea markets allow neither:
+
+**1. Low liquidity**
+
+Since idea markets use bonding curves, people buy and sell directly from the platform rather than with each other. The platform provides constant liquidity.
+
+**2. Information asymmetry**
+
+The fundamental value of an ICO token is often based on “partnerships” and other big announcements that are difficult to verify (especially before being made public). PnD group leaders exploit this by making up unverifiable rumors about partnerships and tempting people to buy in.
+
+The fundamental value of an idea token is fully contained in the idea it represents. There is no secret partnership to concoct, and no information asymmetry between some insider and the public. All possible signals of value are contained in the publicly-traded idea itself, and investors should not buy an idea for any reason other than sincere conviction.
+
+### Won’t idea markets allow people to manipulate narratives directly?
+Direct manipulation is far better. Today, links between information manipulation and vested interests are obfuscated. In idea markets, they’re explicit.
+
+Over time, this only transfers money from propagandists to disruptors:
+
+![](https://miro.medium.com/max/1896/1*KwlwZlhWySEUyV7mKrcFZg.jpeg)
+
+## Conclusion
+
+The “fiat narrative” model is dead. Public thirst for a new reality-definition protocol is urgent.
+Nobody knows what to do about loss of faith in the fiat narrative.
+
+Global content distributors like Facebook and Twitter respond by banning “illegitimate” ideas one at a time. Their approach reflects the mentality — and the futility — of America’s approach to fighting terrorism. The pattern is clear: [Ideas can't be killed by force.](https://medium.com/@harmonylion1/how-to-kill-societys-bad-ideas-2f777581686b)
+
+Ideas can be killed by disinterest — by comparison to an alternative so superior in every way that the original loses its luster.
+
+Idea markets are a protocol for killing bad ideas. They are are therefore the only solution to the “fake news” crisis and the crisis of credibility befalling journalism in general.
+
+> The important thing is to establish a political climate of opinion which will make it politically profitable for the wrong people to do the right thing.” ― Milton Friedman
+
+Still have questions? Check out our interview on the Village Global podcast with Erik Torenberg, here: https://www.breaker.audio/venture-stories/e/48946488
