@@ -108,19 +108,35 @@ Therefore, it seems necessary to create independent markets for different purpos
 
 
 # The platform
+
 The MVP will be a Publication market.
+
 ![](https://miro.medium.com/max/2508/1*cKTML9yiTAqqgG0SlfhQXg.png)
 
-While substantial interest can be earned by buying a top token, this potential gain is tempered by the fact the token’s value must persist in the face of competition for long enough that such interest will accrue before the token price decreases.
+### User actions
 
-Portis.io is built-in so that even the non-crypto-initiated can sign up with an email address and fund their wallets using a debit card. All tokens are priced in USD/DAI for ease.
-User journey:
-User submits link to publication home domain (“nytimes.com”)
-Bonding curve token established for that particular publication
-Users buy/sell tokens for each publication; publications ranked by USD market cap
-The platform:
-The platform locks deposited funds in Compound Finance, which then earn daily interest. (sort of like pooltogether.us)
-90% of the daily interest earned by the locked funds is shared with holders of the top tokens according to market cap. This gives the tokens themselves potential value beyond speculation. 10% will be held by the platform for repayment of investors, as well as development and marketing.
+* Users buy and sell tokens that represent publications.
+* Portis.io allows users to add DAI to their accounts using debit cards.
+* Any user can submit a URL not already on the list. A new bonding curve token is created for each new URL submitted. Only primary domains are accepted (YES: example.com NO: x.example.com, example.com/x).
+
+### Token Pricing
+
+* The first 10,000 tokens cost  each. Token price increases by .01 (one cent) every 100 new tokens minted. This can be curve-defined, does not need to be stepwise. The supply should be exactly 100x the price (pre-interest). This pattern is the same for all publications.
+* The sell price is always 2% below the current buy price. The difference remains locked in http://compound.finance, earning interest for the platform and users as described below in the “interest” section. 
+* All prices are denominated in USD on the front end.
+
+### Interest
+
+* Deposits used to buy tokens are held in http://compound.finance and earn interest. Interest is divided like this:
+* 10% goes to IdeaMarkets as a development fund, to a wallet controlled by me (Mike)
+* 90% is distributed between users according to market capitalization.
+* For example, token holders of a publication comprising 14% of the total market’s capitalization are collectively entitled to 14%*90% of the interest earned by deposits across the entire platform. Only holders of tokens comprising over 0.1% of the total platform’s market cap earn interest.
+* Interest is not distributed to holders separately like a dividend—instead, it is used to re-buy the token they hold on the bonding curve, gradually increasing its price.
+Interest distribution is triggered by calling IdeaTokenFactory.distributeInterest, which can only be triggered every hour by us, or after an additional timeout by anyone.
+
+### Ranking
+
+Tokens are ranked by market capitalization.
 
 # FAQ
 
