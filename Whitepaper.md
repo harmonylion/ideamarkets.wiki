@@ -206,19 +206,20 @@ Over time, this only transfers money from propagandists to disruptors:
 
 Betting on facts is impossible for several reasons:
 
-* There's no finality. Even the most rigorous scientific investigation ultimately comes down to each person's individual judgment.
+* There's no atomicity. Due to the limitations of language, what we commonly call "facts," meaning "atoms of truth," standalone propositions that by themselves are always true—don't ultimately exist. Facts are relevant only in a context, and context is subject to change and interpretation. (This is NOT the same assertion as "truth doesn't ultimately exist," as asserted by relativists or postmodernists. The assumption that truth exists is fundamental to ideamarkets.)
 
-The Ouroboros of scientific credibility (source: slatestarcodex.com). One of the most underrated images on the internet.
+* There's no finality. It's philosophically impossible to settle a debate about "facts," because even the most rigorous scientific investigation ultimately comes down to each person's individual judgment:
 
-* There's no atomicity. Facts only exist in a given context, and context is subject to infinite change. 
+![](https://slatestarcodex.com/blog_images/se_ouroboros.png)
+(Source: slatestarcodex)
 
-The solution therefore is to bet on facts _implicitly_-to bet on something that effectively means the same thing as betting on facts, without the philosophical hurdles.
+Ideamarkets allows people to bet on facts _implicitly_ --to do something that effectively means the same thing as betting on facts, without the philosophical limitations.
 
 **Why not bet on narratives?**
 
-The first possibility is to bet on narratives instead of facts. Since narratives provide context for facts, it's far easier to judge whether a narrative is viable than whether a fact is true. And since narratives rely upon facts, by betting on narratives, we implicitly bet on facts.
+To allow users to bet on facts _implicitly_, the first possible option is to bet on narratives instead of facts. Since narratives provide context for facts, it's far easier to judge whether a narrative is viable than whether a fact is true. And since narratives rely upon facts, by betting on narratives, we implicitly bet on facts.
 
-This creates new problems: 
+However, this creates new problems: 
 
 * How do we define a narrative?
 
