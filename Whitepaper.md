@@ -146,6 +146,76 @@ Interest distribution is triggered by calling IdeaTokenFactory.distributeInteres
 
 Tokens are ranked by market capitalization.
 
+## Why bet on "publications" instead of "facts"
+
+Betting on facts is impossible for several reasons:
+
+### 1. There's no atomicity.
+
+Due to the limitations of language, what we commonly call "facts," meaning "atoms of truth," standalone propositions that by themselves are always true—don't ultimately exist. Facts exist only in a context, and context is subject to change, interpretation, and misinterpretation. (This is NOT the same assertion as "truth doesn't ultimately exist," as asserted by relativists or postmodernists. The assumption that truth exists is fundamental to ideamarkets.)
+
+For example, take this "fact":
+
+* "It's 95 degrees outside."
+
+_How do you know?_
+
+* Our thermometer says it's 95 degrees outside. 
+
+_How do you know?_
+
+* Our thermometer seems to say it's 95 degrees outside. I'm looking at it right now.
+
+_How do you know?_
+
+* Our thermometer seems to say it's 95 degrees outside, but I've actually been poisoned by a stranger with a powerful hallucinogen, and the past two weeks of my life have actually been a dream. 
+
+**How do you know this isn't the case?**
+
+Drastic misunderstandings of context, like the last example, are real possibilities, even if they seem tiny. We gloss over tiny possibilities in daily life in order to live. But solving philosophical problems for society requires building greater philosophical maturity/bandwidth/resolution/tolerance into its systems.
+
+Much as the modern world likes to bloviate about facts, we've never been dealing with them; we've only been dealing with varying degrees of certainty. And since certainty is subjective, a reasonable way to measure it is with financial risk. 
+
+### 2. There's no finality.
+
+It's philosophically impossible to settle a debate about "facts," because even the most rigorous scientific investigation ultimately comes down to individual judgment:
+
+![](https://slatestarcodex.com/blog_images/se_ouroboros.png)
+(Source: slatestarcodex)
+
+**So what do we do?**
+
+Instead of allowing users to bet on facts directly, IdeaMarkets must allow users to bet on facts _implicitly_--to do something that effectively means the same thing as betting on facts, without the philosophical limitations.
+
+**Why not bet on narratives?**
+
+To allow users to bet on facts _implicitly_, the first possible option is to bet on narratives instead of facts. Since narratives provide context for facts, it's far easier to judge whether a narrative is viable than whether a fact is true. And since narratives rely upon facts, by betting on narratives, we implicitly bet on facts.
+
+However, this creates new problems: 
+
+* How do we define a narrative?
+
+* Is a tweet potentially worth the same as a dissertation? 
+
+* Couldn't someone with superior marketing power just take a narrative and promote it better than the original, thus stealing benefit from early investors?
+
+* What if a narrative is mostly right, but then slightly changes due to new evidence? Does the old one, with millions of dollars vested in it, become instantly irrelevant? If not, what do we do -edit it? Who can edit it? How do we prevent that person from editing it for the worse?
+
+It's impractical to bet on narratives.
+
+**Why we bet on publications**
+
+The next level of abstraction is to bet on narrators-publications-promoters of narratives. This way:
+
+* The narrative is flexible and can change with new evidence.
+
+* We know who can change the narrative (the publications themselves can), and if they change it for the worse, they pay for it.
+
+* Marketing teams can steal facts and narratives, but they can't steal entire publications. 
+
+By investing in publications, we implicitly invest in narratives and facts. When we end up being wrong about the facts, we are still rewarded for deciding which publications do a faithful job of incorporating new facts into a narrative that respects our intelligence.
+
+
 # FAQ
 
 ### What do idea markets measure, exactly?
@@ -201,47 +271,6 @@ Direct manipulation is far better. Today, links between information manipulation
 Over time, this only transfers money from propagandists to disruptors:
 
 ![](https://miro.medium.com/max/1896/1*KwlwZlhWySEUyV7mKrcFZg.jpeg)
-
-### Why don't users bet on facts instead of publications?
-
-Betting on facts is impossible for several reasons:
-
-* There's no atomicity. Due to the limitations of language, what we commonly call "facts," meaning "atoms of truth," standalone propositions that by themselves are always true—don't ultimately exist. Facts are relevant only in a context, and context is subject to change and interpretation. (This is NOT the same assertion as "truth doesn't ultimately exist," as asserted by relativists or postmodernists. The assumption that truth exists is fundamental to ideamarkets.)
-
-* There's no finality. It's philosophically impossible to settle a debate about "facts," because even the most rigorous scientific investigation ultimately comes down to each person's individual judgment:
-
-![](https://slatestarcodex.com/blog_images/se_ouroboros.png)
-(Source: slatestarcodex)
-
-Ideamarkets allows people to bet on facts _implicitly_ --to do something that effectively means the same thing as betting on facts, without the philosophical limitations.
-
-**Why not bet on narratives?**
-
-To allow users to bet on facts _implicitly_, the first possible option is to bet on narratives instead of facts. Since narratives provide context for facts, it's far easier to judge whether a narrative is viable than whether a fact is true. And since narratives rely upon facts, by betting on narratives, we implicitly bet on facts.
-
-However, this creates new problems: 
-
-* How do we define a narrative?
-
-* Is a tweet potentially worth the same as a dissertation? 
-
-* Couldn't someone with superior marketing power just take a narrative and promote it better than the original, thus stealing benefit from early investors?
-
-* What if a narrative is mostly right, but then slightly changes due to new evidence? Does the old one, with millions of dollars vested in it, become instantly irrelevant? If not, what do we do -edit it? Who can edit it? How do we prevent that person from editing it for the worse?
-
-It's impractical to bet on narratives.
-
-**Why we bet on publications**
-
-The next level of abstraction is to bet on narrators-publications-promoters of narratives. This way:
-
-* The narrative is flexible and can change with new evidence.
-
-* We know who can change the narrative (the publications themselves can), and if they change it for the worse, they pay for it.
-
-* Marketing teams can steal facts and narratives, but they can't steal entire publications. 
-
-By investing in publications, we implicitly invest in narratives and facts. When we end up being wrong about the facts, we are still rewarded for deciding which publications do a faithful job of incorporating new facts into a narrative that respects our intelligence.
 
 ### Why are only primary domains (example.com) allowed?
 
