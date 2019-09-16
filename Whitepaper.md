@@ -148,40 +148,16 @@ Tokens are ranked by market capitalization.
 
 ## Why bet on "publications" instead of "facts"
 
-Betting on facts is impossible for several reasons:
+Betting on facts is impossible for many reasons. The most relevant may be:
 
-### 1. There's no atomicity.
-
-Due to the limitations of language, what we commonly call "facts," meaning "atoms of truth," standalone propositions that by themselves are always true—don't ultimately exist. Facts exist only in a context, and context is subject to change, interpretation, and misinterpretation. (This is NOT the same assertion as "truth doesn't ultimately exist," as asserted by relativists or postmodernists. The assumption that truth exists is fundamental to ideamarkets.)
-
-For example, take this "fact":
-
-* "It's 95 degrees outside."
-
-_How do you know?_
-
-* Our thermometer says it's 95 degrees outside. 
-
-_How do you know?_
-
-* Our thermometer seems to say it's 95 degrees outside. I'm looking at it right now.
-
-_How do you know?_
-
-* Our thermometer seems to say it's 95 degrees outside, but I've actually been poisoned by a stranger with a powerful hallucinogen, and the past two weeks of my life have actually been a dream. 
-
-**How do you know this isn't the case?**
-
-Drastic misunderstandings of context, like the last example, are real possibilities, even if they seem tiny. We gloss over tiny possibilities in daily life in order to live. But solving philosophical problems for society requires building greater philosophical maturity/bandwidth/resolution/tolerance into its systems.
-
-Much as the modern world likes to bloviate about facts, we've never been dealing with them; we've only been dealing with varying degrees of certainty. And since certainty is subjective, a reasonable way to measure it is with financial risk. 
-
-### 2. There's no finality.
+### There's no finality.
 
 It's philosophically impossible to settle a debate about "facts," because even the most rigorous scientific investigation ultimately comes down to individual judgment:
 
 ![](https://slatestarcodex.com/blog_images/se_ouroboros.png)
 (Source: slatestarcodex)
+
+Much as the modern world likes to bloviate about facts, we've never been dealing with them; we've only been dealing with varying degrees of certainty. And since certainty is subjective, a reasonable way to measure it is with financial risk. 
 
 **So what do we do?**
 
@@ -205,7 +181,7 @@ It's impractical to bet on narratives.
 
 **Why we bet on publications**
 
-The next level of abstraction is to bet on narrators-publications-promoters of narratives. This way:
+The next level of abstraction is to bet on publications--creators of narratives. This way:
 
 * The narrative is flexible and can change with new evidence.
 
@@ -214,7 +190,6 @@ The next level of abstraction is to bet on narrators-publications-promoters of n
 * Marketing teams can steal facts and narratives, but they can't steal entire publications. 
 
 By investing in publications, we implicitly invest in narratives and facts. When we end up being wrong about the facts, we are still rewarded for deciding which publications do a faithful job of incorporating new facts into a narrative that respects our intelligence.
-
 
 # FAQ
 
