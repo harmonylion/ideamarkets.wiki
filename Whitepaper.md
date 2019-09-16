@@ -194,6 +194,54 @@ Over time, this only transfers money from propagandists to disruptors:
 
 ![](https://miro.medium.com/max/1896/1*KwlwZlhWySEUyV7mKrcFZg.jpeg)
 
+### Why don't users bet on facts instead of publications?
+
+Betting on facts is impossible for several reasons:
+
+* There's no finality. Even the most rigorous scientific investigation ultimately comes down to each person's individual judgment.
+
+The Ouroboros of scientific credibility (source: slatestarcodex.com). One of the most underrated images on the internet.
+
+* There's no atomicity. Facts only exist in a given context, and context is subject to infinite change. 
+
+The solution therefore is to bet on facts _implicitly_-to bet on something that effectively means the same thing as betting on facts, without the philosophical hurdles.
+
+**Why not bet on narratives?**
+
+The first possibility is to bet on narratives instead of facts. Since narratives provide context for facts, it's far easier to judge whether a narrative is viable than whether a fact is true. And since narratives rely upon facts, by betting on narratives, we implicitly bet on facts.
+
+This creates new problems: 
+
+* How do we define a narrative?
+
+* Is a tweet potentially worth the same as a dissertation? 
+
+* Couldn't someone with superior marketing power just take a narrative and promote it better than the original, thus stealing benefit from early investors?
+
+* What if a narrative is mostly right, but then slightly changes due to new evidence? Does the old one, with millions of dollars vested in it, become instantly irrelevant? If not, what do we do -edit it? Who can edit it? How do we prevent that person from editing it for the worse?
+
+It's impractical to bet on narratives.
+
+**Why we bet on publications**
+
+The next level of abstraction is to bet on narrators-publications-promoters of narratives. This way:
+
+* The narrative is flexible and can change with new evidence.
+
+* We know who can change the narrative (the publications themselves can), and if they change it for the worse, they pay for it.
+
+* Marketing teams can steal facts and narratives, but they can't steal entire publications. 
+
+By investing in publications, we implicitly invest in narratives and facts. When we end up being wrong about the facts, we are still rewarded for deciding which publications do a faithful job of incorporating new facts into a narrative that respects our intelligence.
+
+### Why are only primary domains (example.com) allowed?
+
+It's too easy to use subdomains to divide support. 
+
+If you and your community invests in nbc.com, and NBC launches news.nbc.com and buys $5M worth of tokens for it, and then switches all their news content to that subdomain, they can essentially steal all the benefit from you and other early adopters.
+
+Allowing only domains creates a proof-of-stake scenario for brands. They can't reset the clock, they just have to play the game.
+
 ## Conclusion
 
 The “fiat narrative” model is dead. Public thirst for a new reality-definition protocol is urgent.
