@@ -68,7 +68,7 @@ Turning narratives into investments changes the way we consume (and produce) inf
 
 ![](https://aboutideamarket.carrd.co/assets/images/image08.jpg?v84933210815751)
 
-## # Defining credibility
+## Defining credibility
 
 Credibility is a relationship between a publisher and its audience. 
 
