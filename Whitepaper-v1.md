@@ -6,7 +6,7 @@ In the same way that fiat currency is only valuable because governments and bank
 
 ### Notes on the current version
 
-Try it: [Ideamarket.io](http://ideamarket.io)
+Try it: [Ideamarket.io](http://ideamarket.io) (The "How it works" page is a bit outdated—read this instead)
 
 Tips:
 
