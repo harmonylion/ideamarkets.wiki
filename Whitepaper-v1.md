@@ -203,7 +203,7 @@ Ideamarket aims to change the incentive landscape for creating common knowledge.
 
 **[Introduction: Decentralizing the search for truth using idea markets](https://medium.com/@harmonylion1/decentralizing-the-search-for-truth-using-financial-markets-648bf4408b5c)** - This article provides a thorough introduction to how idea markets work and why they are needed.
 
-**[How to code unstoppable nonviolent revolutions](https://medium.com/@harmonylion1/how-to-code-unstoppable-nonviolent-revolutions-3f8eab3916be)** - This article shows how Bitcoin is inspired by a philosophy of nonviolence—and how Ideamarket follows in its footsteps.
+**[How to code unstoppable nonviolent revolutions](https://medium.com/@harmonylion1/how-to-code-unstoppable-nonviolent-revolutions-3f8eab3916be)** - This article shows how Bitcoin is inspired by a philosophy of nonviolence, and how Ideamarket follows in its footsteps.
 
 **[A Primer on Idea Markets (Venture Stories Podcast)](https://www.breaker.audio/venture-stories/e/48946488)** - Erik Torenberg chats with Ideamarket's founder about idea markets and how they work, clearing up some of the finer details.
 
