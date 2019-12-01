@@ -194,3 +194,9 @@ Ideamarket aims to change the incentive landscape for creating common knowledge.
 **[A Primer on Idea Markets (Venture Stories Podcast)](https://www.breaker.audio/venture-stories/e/48946488)** - Erik Torenberg chats with Ideamarket's founder about idea markets and how they work, clearing up some of the finer details.
 
 **[20-minute overview of Ideamarket](https://t.co/nPf3su5K2c)** - Ideamarket introduced and explained in 20 minutes on the CurationMarkets community call
+
+## Community
+
+**Twitter: http://twitter.com/ideamarkets_**
+
+**Telegram: [https://t.me/joinchat/GqbLsRWJOEjD_aTKJA96lQ](https://t.me/joinchat/GqbLsRWJOEjD_aTKJA96lQ)**
