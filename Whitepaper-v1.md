@@ -1,6 +1,8 @@
 # Ideamarket: A proof-of-credibility consensus mechanism
 
-Summary: In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates "fake news." Publishers can use Ideamarket to establish "hard credibility."
+## Summary
+
+In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates "fake news." Publishers can use Ideamarket to establish "hard credibility."
 
 ## How it works
 
