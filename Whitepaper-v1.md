@@ -6,10 +6,11 @@ In the same way that fiat currency is only valuable because governments and bank
 
 ### Notes on the current version
 
-Try it: [Ideamarket.io](http://ideamarket.io) (The "How it works" page is a bit outdated—read this instead)
+Try it: [Ideamarket.io](http://ideamarket.io) 
 
 Tips:
 
+* The "How it works" page is a bit outdated—read this instead
 * Use Portis wallet (portis.io) — use a browser without Brave Browser Wallet, Metamask, or other competing wallets
 * Have at least $10 of both ETH and DAI in your Portis wallet
 
