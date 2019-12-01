@@ -161,6 +161,8 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 
 Goals for the near future include:
 
+* High-quality code audits
+
 * Open-sourcing Ideamarket to allow anyone to create curation markets with a similar structure, enabling markets for music, people, or anything
 
 * Creating direct-buy links to make it easy for publishers to invite their audiences to buy tokens for their publication. We own the domain *mouth.is* for this purpose (Example: mouth.is/cernovich.com)
@@ -168,8 +170,6 @@ Goals for the near future include:
 * Building a browser extension to show Ideamarket rank alongside any link, obviating the need for centralized control and censorship
 
 * Releasing an open-source permafund protocol to allow anyone to create permanent interest-earning pools. This will enable anyone to instantly create a trust fund, make a perpetual donation to a charity, establish permanent continuous funding for a DAO, or create recurring rewards for gaming platforms and competitions
-
-* High-quality code audits
 
 We're raising $1.5 million on a capped income-sharing agreement to achieve the above.
 
@@ -179,6 +179,19 @@ We also happily accept smaller contributions at our Gitcoin grant: **[https://gi
 
 Long-term leadership will involve a foundation or a DAO.
 
+## Team
+
+Founder: Mike Elias
+
+v1.0 was built by talented developers:
+
+* Tommy Cox (front end)
+* Euka Ryote (smart contracts)
+* P Bhanu Teja (smart contracts)
+* Sofiane Akermoun (bonding curve)
+* Shubham Gupta (bonding curve)
+
+Special thanks to you guys—your hard work and faith brought Ideamarket into existence. Would love to have any or all of you stay on this project into the future.
 
 ## Conclusion
 
