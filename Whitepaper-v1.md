@@ -63,6 +63,8 @@ Integrate our browser extension that shows ideamarket publication rank in the me
 
 ![](https://aboutideamarket.carrd.co/assets/images/image04.jpg?v65800280815751)
 
+**Read full details on our browser extension [here](https://medium.com/@harmonylion1/how-idea-markets-solve-fake-news-in-one-easy-step-bb972d8d9296).**
+
 ### Everyone
 
 Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
