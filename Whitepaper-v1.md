@@ -13,6 +13,7 @@ Tips:
 * The "How it works" page is a bit outdated—read this instead
 * Use Portis wallet (portis.io) — use a browser without Brave Browser Wallet, Metamask, or other competing wallets
 * Have at least $10 of both ETH and DAI in your Portis wallet
+* It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
 Notes:
 
@@ -30,7 +31,7 @@ Notes:
 
 * Anyone can trigger the distribution of platform-wide interest at any time.
 
-* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund. It's only possible to submit primary domains (example.xyz) — subdomains and paths are not allowed.
+* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund. It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
 ![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v84933210815751)
 
