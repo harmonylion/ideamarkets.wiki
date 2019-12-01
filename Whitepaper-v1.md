@@ -4,6 +4,21 @@
 
 In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates fake news. Publishers can use Ideamarket to establish "hard credibility."
 
+### Notes on the current version
+
+Try it: [Ideamarket.io](http://ideamarket.io)
+
+Tips:
+
+* Use Portis wallet (portis.io) — use a browser without Brave Browser Wallet, Metamask, or other competing wallets
+* Have at least $10 of both ETH and DAI in your Portis wallet
+
+Notes:
+
+* The platform is still brand-new and a bit creaky. It often takes multiple confirmations to submit a new publication, buy tokens, or distribute interest. But don't worry — if you use the tips above, everything should work.
+* The contracts have not yet been audited.
+* **You will start by losing 90% of funds spent on tokens.** This is by design — don't be surprised!
+
 ## How it works
 
 * Buy publications to increase their visibility and credibility. The first 10,000 tokens for any publication cost $1 each. Token price increases by $0.01 for every 100 tokens bought after that.
