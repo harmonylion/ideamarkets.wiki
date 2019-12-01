@@ -17,7 +17,7 @@ Notes:
 
 * The platform is still brand-new and a bit creaky. It often takes multiple confirmations to submit a new publication, buy tokens, or distribute interest. But don't worry — if you use the tips above, everything should work.
 * The contracts have not yet been audited.
-* **You will start by losing 90% of funds spent on tokens.** This is by design — don't be surprised!
+* **You will start by losing 90% of funds spent on tokens.** Don't be surprised!
 
 ## How it works
 
