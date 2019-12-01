@@ -1,0 +1,140 @@
+# Ideamarket: A proof-of-credibility consensus mechanism
+
+Summary: In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates "fake news." Publishers can use Ideamarket to establish "hard credibility."
+
+## How it works
+
+* Buy publications to increase their visibility and credibility. The first 10,000 tokens for any publication cost $1 each. Token price increases by $0.01 for every 100 tokens bought after that.
+
+* 90% of the USD value of all token purchases stays in the pool permanently.
+
+* The funds used to buy tokens are deposited into a pool that earns interest. 90% of pooled interest is given to holders of top tokens (by market cap) at the time of distribution. 10% goes into our dev fund.
+
+* Anyone can trigger the distribution of platform-wide interest at any time.
+
+* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund.
+
+![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v84933210815751)
+
+Ideamarket is:
+
+**Uncensorable** — A listed publication can never be removed from the global conversation.
+
+**Unpartisan** — Ideamarket doesn't care what you believe—only that you believe it enough to risk money.
+
+**Unstoppable** — Ideamarket makes it more profitable for media to earn public trust than to control public opinion.
+
+## How to use it
+
+### Venture philosophers
+
+Profit by finding and popularizing important voices.
+
+### Publishers
+
+Monetize your audience without paywalls, ads, or donations. Buy your own tokens on a recurring basis to signal your commitment to earning public trust over the long-term.
+
+### Advertisers and "outsider" political candidates
+
+Liberate yourself from dependence on corporate media and ensure your narrative gets a fair comparison with other narratives.
+
+### Brave Browser
+
+Integrate our browser extension that shows ideamarket publication rank in the metadata for every link. Save Google and Facebook billions on futile efforts to fight fake news via monitoring, machine learning, and centralized censorship.
+
+![](https://aboutideamarket.carrd.co/assets/images/image04.jpg?v65800280815751)
+
+### Everyone
+
+Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
+
+## Why it works
+
+When seeking narratives, people seek what's **overvalued** (whatever corporate media says). When seeking investments, people seek what's **undervalued** ("Shill me x").
+
+Turning narratives into investments changes the way we consume (and produce) information:
+
+### **Fosters ideological unity** by making understanding other viewpoints a financial necessity
+
+![](https://aboutideamarket.carrd.co/assets/images/image01.jpg?v84933210815751)
+
+### **Undermines propaganda** by moving money (and trust) from platforms that imitate insight to those that truly provide it
+
+![](https://aboutideamarket.carrd.co/assets/images/image03.jpg?v84933210815751)
+
+### **Solves fake news** by making credibility extremely expensive to fake
+
+![](https://aboutideamarket.carrd.co/assets/images/image08.jpg?v84933210815751)
+
+## # Defining credibility
+
+Credibility is a relationship between a publisher and its audience. 
+
+In a technical sense, credibility is the extent to which a publisher can convince its audience that it’s the most profitable investment of all competing alternatives on ideamarket.
+
+Bitcoin mining: involves using **hashpower** to compete over **block rewards** distributed by a **mining algorithm.**
+
+“Credibility mining”: involves using **published content** to compete over **trust** distributed by **the public.**
+
+Like Bitcoin mining, credibility mining requires a high up-front investment. Users start off 90% in debt, with little hope of recouping their funds through token appreciation. However, interest payments to top tokens will be extremely high and tokens that can maintain a leading position over time will produce income for their holders. 
+
+Proof-of-credibility says, “If there were a superior alternative to current market winners, someone would have noticed it by now.” The more Ideamarket's capitalization grows, the more its investor base diversifies into new demographics and populations, and the more its results reverberate through browser extensions and other media, the closer and closer this proposition comes to being true.
+
+## Why 90%?
+
+### **Increases activist investment thesis.** 
+
+Ideamarket provides a far superior platform for activism compared to political campaigns: 
+
+![](https://aboutideamarket.carrd.co/assets/images/image07.jpg?v89140430815751)
+
+With such a high up-front cost, people will more frequently consider their purchase an activist donation than an investment. This improves the quality of the market's signal
+
+### **Grows permafund quickly, securing the network.** 
+
+A large permafund implies a large opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to seize the top spot. The permafund in this sense "secures the network" in the same way that Bitcoin's market cap does—the larger it is, the safer the market.
+
+### **Aligns incentives between VCs and the public.**
+
+With high up-front costs and a large opportunity to profit, the smart VC play is to understand the needs of the public and make large investments in publications that truly deserve long-term relevance. VCs will seek out whistleblowers, breakthrough scientists, and breakers of taboos, and make them the next hot startups. Ideamarket requires activists and investors to think more like one another.
+
+### **Provides an excellent channel for nonviolent protest.** 
+
+— challenge corporate media to join in
+
+### **Defends well against common attacks.** 
+
+See next section.
+
+## Common attacks
+
+
+###  51% attack
+
+A giant corporation makes makes a buy as large as the entire previous market cap, becoming entitled to half the interest generated.
+
+The results of a 51% attack are as follows:
+
+- Instant 90% loss of capital for the attacker
+- Instant 45%+ increase of platform market cap, increasing competition and interest payouts to other leading publishers
+- Despite increased competition, the attacker must survive as a leading token long enough to profit from interest
+- Given high up-front costs, follow-on investment will be largely ideological — if people don’t agree, they won’t invest
+
+A 51% attack is a benefit to the community and a huge risk to the attacker.
+
+
+### Pile-on attack
+
+All investors pile into the top token in order to benefit from permafund interest. Results:
+
+- Instant 90% loss of capital for attackers
+- Attackers must yield 100% on interest to break even, and the top token must stay at the top long enough for this to happen.
+- New investment continues to be ideologically driven, increasing risk and unpredictability
+
+
+### Mint P&D 
+
+A scammer mints a new publication and buys the first *n* number of tokens, increasing the buy price and dumping on follow-on investors.
+
+- 90% loss of capital for the attacker, who must 10x the token price to break even
+- 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
