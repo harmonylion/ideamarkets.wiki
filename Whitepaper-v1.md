@@ -2,7 +2,7 @@
 
 ## Summary
 
-In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates "fake news." Publishers can use Ideamarket to establish "hard credibility."
+In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates fake news. Publishers can use Ideamarket to establish "hard credibility."
 
 ## How it works
 
@@ -167,3 +167,12 @@ Long-term leadership will involve a foundation or a DAO.
 
 Ideamarket aims to change the incentive landscape for creating common knowledge. Success is achieved not when lies disappear forever, but when the trend reverses from a competition to exploit, terrorize, and divide the public to a competition to serve, inspire, and unite it.
 
+## Resources
+
+**[Introduction: Decentralizing the search for truth using idea markets](https://medium.com/@harmonylion1/decentralizing-the-search-for-truth-using-financial-markets-648bf4408b5c)** - This article provides a thorough introduction to how idea markets work and why they are needed.
+
+**[How to code unstoppable nonviolent revolutions](https://medium.com/@harmonylion1/how-to-code-unstoppable-nonviolent-revolutions-3f8eab3916be)** - This article shows how Bitcoin is inspired by a philosophy of nonviolence—and how Ideamarket follows in its footsteps.
+
+**[A Primer on Idea Markets (Venture Stories Podcast)](https://www.breaker.audio/venture-stories/e/48946488)** - Erik Torenberg chats with Ideamarket's founder about idea markets and how they work, clearing up some of the finer details.
+
+**[20-minute overview of Ideamarket](https://t.co/nPf3su5K2c)** - Ideamarket introduced and explained in 20 minutes on the CurationMarkets community call
