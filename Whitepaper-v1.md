@@ -30,7 +30,7 @@ Notes:
 
 * Anyone can trigger the distribution of platform-wide interest at any time.
 
-* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund.
+* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund. It's only possible to submit primary domains (example.xyz) — subdomains and paths are not allowed.
 
 ![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v84933210815751)
 
@@ -98,7 +98,7 @@ Like Bitcoin mining, credibility mining requires a high up-front investment. Use
 
 Proof-of-credibility says, “If there were a superior alternative to current market winners, someone would have noticed it by now.” The more Ideamarket's capitalization grows, the more its investor base diversifies into new demographics and populations, and the more its results reverberate through browser extensions and other media, the closer and closer this proposition comes to being true.
 
-## Why 90%?
+## Why should users lose 90% of their investment up front?
 
 ### **Increases activist investment thesis.** 
 
@@ -156,6 +156,7 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 
 - 90% loss of capital for the attacker, who must 10x the token price to break even
 - 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
+
 
 ## Roadmap
 
