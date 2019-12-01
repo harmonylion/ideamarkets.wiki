@@ -10,7 +10,7 @@ In the same way that fiat currency is only valuable because governments and bank
 
 * 90% of the USD value of all token purchases stays in the pool permanently.
 
-* The funds used to buy tokens are deposited into a pool that earns interest. 90% of pooled interest is given to holders of top tokens (by market cap) at the time of distribution. 10% goes into our dev fund.
+* The funds used to buy tokens are deposited into a pool that earns interest. 90% of pooled interest is given to holders of top tokens (by market cap) at the time of distribution. 10% goes into the Ideamarket dev fund.
 
 * Anyone can trigger the distribution of platform-wide interest at any time.
 
