@@ -140,3 +140,30 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 
 - 90% loss of capital for the attacker, who must 10x the token price to break even
 - 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
+
+## Roadmap
+
+We're raising $1.5 million on a capped income-sharing agreement. $1 million will go directly to our permafund, creating roughly $1,000 of interest per week for users. 
+
+$500,000 will go toward the following:
+
+* Open-sourcing Ideamarket to allow anyone to create curation markets with a similar structure, enabling markets for music, people, or anything
+
+* Creating direct-buy links to make it easy for publishers to invite their audiences to buy tokens for their publication. We own the domain *mouth.is* for this purpose (Example: http://mouth.is/cernovich.com)
+
+* Building a browser extension to show Ideamarket rank alongside any link, obviating the need for centralized control and censorship
+
+* Releasing an open-source permafund protocol to allow anyone to create permanent interest-earning pools. This will enable anyone to instantly create a trust fund, make a perpetual donation to a charity, establish permanent continuous funding for a DAO, or create recurring rewards for gaming platforms and competitions
+
+* High-quality code audits
+
+
+## Governance
+
+Long-term leadership will involve a foundation or a DAO.
+
+
+## Conclusion
+
+Ideamarket aims to change the incentive landscape for creating common knowledge. Success is achieved not when lies disappear forever, but when the trend reverses from a competition to exploit, terrorize, and divide the public to a competition to serve, inspire, and unite it.
+
