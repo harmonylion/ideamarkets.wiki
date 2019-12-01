@@ -92,7 +92,7 @@ Ideamarket provides a far superior platform for activism compared to political c
 
 With such a high up-front cost, people will more frequently consider their purchase an activist donation than an investment. This increases signal.
 
-### **Grows permafund quickly, securing the network.** 
+### **Grows the permafund quickly.** 
 
 A large permafund implies a large opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to seize the top spot.
 
@@ -100,9 +100,9 @@ A large permafund implies a large opportunity to earn interest, which inspires c
 
 With high up-front costs and a large opportunity to profit, the smart VC play is to understand the needs of the public and make large investments in publications that truly deserve long-term relevance. VCs will seek out whistleblowers, breakthrough scientists, and breakers of taboos, and make them the next hot startups. Ideamarket requires activists and investors to think more like one another.
 
-### **Provides an excellent channel for nonviolent protest.** 
+### **Provides an excellent channel for [nonviolent protest](https://medium.com/@harmonylion1/how-to-code-unstoppable-nonviolent-revolutions-3f8eab3916be).** 
 
-— challenge corporate media to join in
+Ideamarket is a venue for the public to express confidence in publishers, and for publishers to signal confidence in themselves. Demand that media corporations buy their own tokens, and use our browser extension (coming in the future) to increase the influence of "hard credibility."
 
 ### **Defends well against common attacks.** 
 
