@@ -90,11 +90,11 @@ Ideamarket provides a far superior platform for activism compared to political c
 
 ![](https://aboutideamarket.carrd.co/assets/images/image07.jpg?v89140430815751)
 
-With such a high up-front cost, people will more frequently consider their purchase an activist donation than an investment. This improves the quality of the market's signal
+With such a high up-front cost, people will more frequently consider their purchase an activist donation than an investment. This increases signal.
 
 ### **Grows permafund quickly, securing the network.** 
 
-A large permafund implies a large opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to seize the top spot. The permafund in this sense "secures the network" in the same way that Bitcoin's market cap does—the larger it is, the safer the market.
+A large permafund implies a large opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to seize the top spot.
 
 ### **Aligns incentives between VCs and the public.**
 
