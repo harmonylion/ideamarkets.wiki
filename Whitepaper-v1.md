@@ -164,7 +164,7 @@ $500,000 will go toward the following:
 
 * Open-sourcing Ideamarket to allow anyone to create curation markets with a similar structure, enabling markets for music, people, or anything
 
-* Creating direct-buy links to make it easy for publishers to invite their audiences to buy tokens for their publication. We own the domain *mouth.is* for this purpose (Example: http://mouth.is/cernovich.com)
+* Creating direct-buy links to make it easy for publishers to invite their audiences to buy tokens for their publication. We own the domain *mouth.is* for this purpose (Example: mouth.is/cernovich.com)
 
 * Building a browser extension to show Ideamarket rank alongside any link, obviating the need for centralized control and censorship
 
@@ -172,6 +172,7 @@ $500,000 will go toward the following:
 
 * High-quality code audits
 
+We also happily accept smaller contributions at our Gitcoin grant: **[https://gitcoin.co/grants/175/idea-markets](https://gitcoin.co/grants/175/idea-markets)**
 
 ## Governance
 
@@ -183,6 +184,8 @@ Long-term leadership will involve a foundation or a DAO.
 Ideamarket aims to change the incentive landscape for creating common knowledge. Success is achieved not when lies disappear forever, but when the trend reverses from a competition to exploit, terrorize, and divide the public to a competition to serve, inspire, and unite it.
 
 ## Resources
+
+**Gitcoin grant: [https://gitcoin.co/grants/175/idea-markets](https://gitcoin.co/grants/175/idea-markets)**
 
 **[Introduction: Decentralizing the search for truth using idea markets](https://medium.com/@harmonylion1/decentralizing-the-search-for-truth-using-financial-markets-648bf4408b5c)** - This article provides a thorough introduction to how idea markets work and why they are needed.
 
