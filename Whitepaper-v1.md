@@ -158,9 +158,7 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 
 ## Roadmap
 
-We're raising $1.5 million on a capped income-sharing agreement. $1 million will go directly to our permafund, creating roughly $1,000 of interest per week for users. 
-
-$500,000 will go toward the following:
+Goals for the near future include:
 
 * Open-sourcing Ideamarket to allow anyone to create curation markets with a similar structure, enabling markets for music, people, or anything
 
@@ -171,6 +169,8 @@ $500,000 will go toward the following:
 * Releasing an open-source permafund protocol to allow anyone to create permanent interest-earning pools. This will enable anyone to instantly create a trust fund, make a perpetual donation to a charity, establish permanent continuous funding for a DAO, or create recurring rewards for gaming platforms and competitions
 
 * High-quality code audits
+
+We're raising $1.5 million on a capped income-sharing agreement to achieve the above.
 
 We also happily accept smaller contributions at our Gitcoin grant: **[https://gitcoin.co/grants/175/idea-markets](https://gitcoin.co/grants/175/idea-markets)**
 
