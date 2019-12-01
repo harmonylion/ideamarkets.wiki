@@ -21,7 +21,7 @@ Notes:
 
 ## How it works
 
-* Buy publications to increase their visibility and credibility. The first 10,000 tokens for any publication cost $1 each. Token price increases by $0.01 for every 100 tokens bought after that.
+* Buy publication tokens to increase their visibility and implied credibility. The first 10,000 tokens for any publication cost $1 each. Token price increases by $0.01 for every 100 tokens bought after that.
 
 * 90% of the USD value of all token purchases stays in the pool permanently.
 
