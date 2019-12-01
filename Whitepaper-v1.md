@@ -74,9 +74,9 @@ Credibility is a relationship between a publisher and its audience.
 
 In a technical sense, credibility is the extent to which a publisher can convince its audience that it’s the most profitable investment of all competing alternatives on ideamarket.
 
-Bitcoin mining: involves using **hashpower** to compete over **block rewards** distributed by a **mining algorithm.**
+If: Bitcoin mining involves using **hashpower** to compete over **block rewards** distributed by a **mining algorithm**
 
-“Credibility mining”: involves using **published content** to compete over **trust** distributed by **the public.**
+Then: “Credibility mining” involves using **published content** to compete over **trust** distributed by **the public.**
 
 Like Bitcoin mining, credibility mining requires a high up-front investment. Users start off 90% in debt, with little hope of recouping their funds through token appreciation. However, interest payments to top tokens will be extremely high and tokens that can maintain a leading position over time will produce income for their holders. 
 
