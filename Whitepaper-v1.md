@@ -153,7 +153,7 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 - 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
 
 
-## How to solve fake news: Browser extension
+## How to solve fake news
 
 Our approach to solving fake news consists of **a browser extension that inserts publication ranking into link metadata** and displays it for users.
 
