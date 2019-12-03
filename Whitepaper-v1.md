@@ -57,19 +57,11 @@ Monetize your audience without paywalls, ads, or donations. Buy your own tokens 
 
 Liberate yourself from dependence on corporate media and ensure your narrative gets a fair comparison with other narratives.
 
-### Brave Browser
-
-Integrate our browser extension that shows ideamarket publication rank in the metadata for every link. Save Google and Facebook billions on futile efforts to fight fake news via monitoring, machine learning, and centralized censorship.
-
-![](https://aboutideamarket.carrd.co/assets/images/image04.jpg?v65800280815751)
-
-**Read full details on our browser extension [here](https://medium.com/@harmonylion1/how-idea-markets-solve-fake-news-in-one-easy-step-bb972d8d9296).**
-
 ### Everyone
 
 Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
 
-## Brave Browser
+## Browser extension: How to solve fake news
 
 Our approach to solving fake news consists of **a browser extension that inserts publication ranking into link metadata** and displays it for users.
 
