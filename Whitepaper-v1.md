@@ -59,7 +59,7 @@ Liberate yourself from dependence on corporate media and ensure your narrative g
 
 ### Everyone
 
-Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
+Make public disagreements more productive by demanding all influencers "put money where their mouth is."
 
 ## Why it works
 
