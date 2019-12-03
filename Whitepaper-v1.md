@@ -61,39 +61,6 @@ Liberate yourself from dependence on corporate media and ensure your narrative g
 
 Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
 
-## Browser extension: How to solve fake news
-
-Our approach to solving fake news consists of **a browser extension that inserts publication ranking into link metadata** and displays it for users.
-
-![](https://miro.medium.com/max/3732/1*oQZutrcqBxcyFjh-02a94Q.png)
-
-For example, if The Telegraph is ranked #4:
-
-![](https://miro.medium.com/max/3488/1*FejvXuK1ByMDecHYPoi6EQ.png)
-
-Anywhere an article from The Telegraph appears on the internet, it will be accompanied by a little green “4”:
-
-![](https://miro.medium.com/max/3252/1*RWyTOgmhH9cWqkRlZYSmCA.png)
-
-This approach has several major advantages:
-
-* **Gives users control.** Users can set a “minimum ranking” on their browsers to automatically hide all content that comes from unlisted publications and those below a certain rank. (For example: “show only articles from top 100 publications”)
-
-* **No effort required for platforms.** Facebook has no need to monitor fake news, nor crowdsource it, nor build AI to recognize it, nor field complaints from organizations whose content was censored. The market assumes all epistemic responsibility, and users decide how much variability to tolerate.
-
-* **Improved token value proposition.** With easy (and perhaps universal) implementation of browser and platform filters, publication rank has a direct correlation to attention received, regardless of whether people visit the ideamarkets.org website. This reinforces the investment proposition for publication tokens and encourages serious participation by publications and their audiences.
-
-* **Objective.** There is no judgment—moral, epistemic, or otherwise—implied by the ranking. Publication ranking is an objective, statistical fact that anyone has the ability to influence. The integrity of rankings can be verified in the ideamarkets.org code.
-
-* **Inspires investigation.** An article with a low ranking indicates high potential for investment upside if its content turns out to be meaningful. This inspires people to investigate articles from low-ranked publications for themselves.
-
-* **Low cost to implement.** Browser extensions are easy to develop, and simple “check ranking, display if” APIs are easy for platforms to integrate.
-
-By contrast:
-
-![](https://miro.medium.com/max/2492/1*_tWbIkJx6-FZnEZZWmTbUg.png)
-
-
 ## Why it works
 
 When seeking narratives, people seek what's **overvalued** (whatever corporate media says). When seeking investments, people seek what's **undervalued** ("Shill me x").
@@ -186,6 +153,39 @@ A scammer mints a new publication and buys the first *n* number of tokens, incre
 - 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
 
 
+## How to solve fake news: Browser extension
+
+Our approach to solving fake news consists of **a browser extension that inserts publication ranking into link metadata** and displays it for users.
+
+![](https://miro.medium.com/max/3732/1*oQZutrcqBxcyFjh-02a94Q.png)
+
+For example, if The Telegraph is ranked #4:
+
+![](https://miro.medium.com/max/3488/1*FejvXuK1ByMDecHYPoi6EQ.png)
+
+Anywhere an article from The Telegraph appears on the internet, it will be accompanied by a little green “4”:
+
+![](https://miro.medium.com/max/3252/1*RWyTOgmhH9cWqkRlZYSmCA.png)
+
+This approach has several major advantages:
+
+* **Gives users control.** Users can set a “minimum ranking” on their browsers to automatically hide all content that comes from unlisted publications and those below a certain rank. (For example: “show only articles from top 100 publications”)
+
+* **No effort required for platforms.** Facebook has no need to monitor fake news, nor crowdsource it, nor build AI to recognize it, nor field complaints from organizations whose content was censored. The market assumes all epistemic responsibility, and users decide how much variability to tolerate.
+
+* **Improved token value proposition.** With easy (and perhaps universal) implementation of browser and platform filters, publication rank has a direct correlation to attention received, regardless of whether people visit the ideamarkets.org website. This reinforces the investment proposition for publication tokens and encourages serious participation by publications and their audiences.
+
+* **Objective.** There is no judgment—moral, epistemic, or otherwise—implied by the ranking. Publication ranking is an objective, statistical fact that anyone has the ability to influence. The integrity of rankings can be verified in the ideamarkets.org code.
+
+* **Inspires investigation.** An article with a low ranking indicates high potential for investment upside if its content turns out to be meaningful. This inspires people to investigate articles from low-ranked publications for themselves.
+
+* **Low cost to implement.** Browser extensions are easy to develop, and simple “check ranking, display if” APIs are easy for platforms to integrate.
+
+By contrast:
+
+![](https://miro.medium.com/max/2492/1*_tWbIkJx6-FZnEZZWmTbUg.png)
+
+
 ## Roadmap
 
 Goals for the near future include:
@@ -200,9 +200,11 @@ Goals for the near future include:
 
 * Releasing an open-source permafund protocol to allow anyone to create permanent interest-earning pools. This will enable anyone to instantly create a trust fund, make a perpetual donation to a charity, establish permanent continuous funding for a DAO, or create recurring rewards for gaming platforms and competitions
 
+## Invest and contribute
+
 We're raising $1.5 million on a capped income-sharing agreement to achieve the above.
 
-We also happily accept smaller contributions at our Gitcoin grant: **[https://gitcoin.co/grants/175/idea-markets](https://gitcoin.co/grants/175/idea-markets)**
+We also have a Gitcoin grant, where community donations can accelerate short-term development: **[https://gitcoin.co/grants/175/idea-markets](https://gitcoin.co/grants/175/idea-markets)**
 
 ## Governance
 
