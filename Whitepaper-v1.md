@@ -69,6 +69,39 @@ Integrate our browser extension that shows ideamarket publication rank in the me
 
 Make public disagreements more productive by "putting money where your mouth is," and expecting trolls and rabble-rousers to do the same.
 
+## Brave Browser
+
+Our approach to solving fake news consists of **a browser extension that inserts publication ranking into link metadata** and displays it for users.
+
+![](https://miro.medium.com/max/3732/1*oQZutrcqBxcyFjh-02a94Q.png)
+
+For example, if The Telegraph is ranked #4:
+
+![](https://miro.medium.com/max/3488/1*FejvXuK1ByMDecHYPoi6EQ.png)
+
+Anywhere an article from The Telegraph appears on the internet, it will be accompanied by a little green “4”:
+
+![](https://miro.medium.com/max/3252/1*RWyTOgmhH9cWqkRlZYSmCA.png)
+
+This approach has several major advantages:
+
+* **Gives users control.** Users can set a “minimum ranking” on their browsers to automatically hide all content that comes from unlisted publications and those below a certain rank. (For example: “show only articles from top 100 publications”)
+
+* **No effort required for platforms.** Facebook has no need to monitor fake news, nor crowdsource it, nor build AI to recognize it, nor field complaints from organizations whose content was censored. The market assumes all epistemic responsibility, and users decide how much variability to tolerate.
+
+* **Improved token value proposition.** With easy (and perhaps universal) implementation of browser and platform filters, publication rank has a direct correlation to attention received, regardless of whether people visit the ideamarkets.org website. This reinforces the investment proposition for publication tokens and encourages serious participation by publications and their audiences.
+
+* **Objective.** There is no judgment—moral, epistemic, or otherwise—implied by the ranking. Publication ranking is an objective, statistical fact that anyone has the ability to influence. The integrity of rankings can be verified in the ideamarkets.org code.
+
+* **Inspires investigation.** An article with a low ranking indicates high potential for investment upside if its content turns out to be meaningful. This inspires people to investigate articles from low-ranked publications for themselves.
+
+* **Low cost to implement.** Browser extensions are easy to develop, and simple “check ranking, display if” APIs are easy for platforms to integrate.
+
+By contrast:
+
+![](https://miro.medium.com/max/2492/1*_tWbIkJx6-FZnEZZWmTbUg.png)
+
+
 ## Why it works
 
 When seeking narratives, people seek what's **overvalued** (whatever corporate media says). When seeking investments, people seek what's **undervalued** ("Shill me x").
