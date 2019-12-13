@@ -31,7 +31,7 @@ Notes:
 
 * If you don't see your favorite publication listed, add it. It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
-![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v84933210815751)
+![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v34472708026751)
 
 Ideamarket is:
 
