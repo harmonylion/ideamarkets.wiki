@@ -2,36 +2,34 @@
 
 ## Summary
 
-In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define reality without relying on media corporations. It also fosters consensus, creates high-quality common knowledge, and eliminates fake news. Publishers can use Ideamarket to establish "hard credibility."
+In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define credibility without relying on media corporations, creating "hard credibility" for the first time in the world. Ideamarket fosters consensus, creates high-quality common knowledge, and eliminates fake news.
 
-### Notes on the current version
+### Read before using
 
 Try it: [Ideamarket.io](http://ideamarket.io) 
 
 Tips:
 
-* The "How it works" page is a bit outdated—read this instead
-* Use Portis wallet (portis.io) — use a browser without Brave Browser Wallet, Metamask, or other competing wallets
-* Have at least $10 of both ETH and DAI in your Portis wallet
+* Have both ETH and DAI in your wallet. Payments are made in DAI and need ETH for gas.
 * It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
 Notes:
 
-* The platform is still brand-new and a bit creaky. It often takes multiple confirmations to submit a new publication, buy tokens, or distribute interest. But don't worry — if you use the tips above, everything should work.
+* It often takes multiple confirmations to buy tokens.
 * The contracts have not yet been audited.
-* **You will start by losing 90% of funds spent on tokens.** Don't be surprised!
+* 2% of all purchases goes to the "permafund," which earns interest for users forever. Read more about the permafund below.
 
 ## How it works
 
 * Buy publication tokens to increase their visibility and implied credibility. The first 10,000 tokens for any publication cost $1 each. Token price increases by $0.01 for every 100 tokens bought after that.
 
-* 90% of the USD value of all token purchases stays in the pool permanently.
+* 2% of the USD value of all token purchases stays in the pool permanently.
 
 * The funds used to buy tokens are deposited into a pool that earns interest. 90% of pooled interest is given to holders of top tokens (by market cap) at the time of distribution. 10% goes into the Ideamarket dev fund.
 
 * Anyone can trigger the distribution of platform-wide interest at any time.
 
-* If you don't see your favorite publication listed, add it for $10. The fee is necessary to deter spam, and goes into the permafund. It's only possible to submit primary domains (example.xyz), not subdomains or paths.
+* If you don't see your favorite publication listed, add it. It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
 ![How Ideamarket works](https://aboutideamarket.carrd.co/assets/images/image02.jpg?v84933210815751)
 
@@ -89,31 +87,29 @@ If: Bitcoin mining involves using **hashpower** to compete over **block rewards*
 
 Then: “Credibility mining” involves using **published content** to compete over **trust** distributed by **the public.**
 
-Like Bitcoin mining, credibility mining requires a high up-front investment. Users start off 90% in debt, with little hope of recouping their funds through token appreciation. However, interest payments to top tokens will be extremely high and tokens that can maintain a leading position over time will produce income for their holders. 
+Like Bitcoin mining, credibility mining requires up-front risk. Users start off 2% down, with a chance of losing capital from loss of token value (if token supply >10,000). However, interest yield to top tokens will be extremely high and those that can maintain a leading position over time will produce income for holders. 
 
 Proof-of-credibility says, “If there were a superior alternative to current market winners, someone would have noticed it by now.” The more Ideamarket's capitalization grows, the more its investor base diversifies into new demographics and populations, and the more its results reverberate through browser extensions and other media, the closer and closer this proposition comes to being true.
 
-## Why should users lose 90% of their investment up front?
+## Why use Ideamarket
 
-### **Increases activist investment thesis.** 
+### **Activist investment thesis.** 
 
 Ideamarket provides a far superior platform for activism compared to political campaigns: 
 
 ![](https://aboutideamarket.carrd.co/assets/images/image07.jpg?v89140430815751)
 
-With such a high up-front cost, people will more frequently consider their purchase an activist donation than an investment. This increases signal.
+### **Permafund guarantees growth.** 
 
-### **Grows the permafund quickly.** 
-
-A large permafund implies a large opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to seize the top spot.
+A growing permafund provides a growing opportunity to earn interest, which inspires competition and participation. Participation increases the market capitalizations of the top tokens, which in turn increases the amount an attacker would have to spend to take the top spot by force.
 
 ### **Aligns incentives between VCs and the public.**
 
-With high up-front costs and a large opportunity to profit, the smart VC play is to understand the needs of the public and make large investments in publications that truly deserve long-term relevance. VCs will seek out whistleblowers, breakthrough scientists, and breakers of taboos, and make them the next hot startups. Ideamarket requires activists and investors to think more like one another.
+The smart VC play is to understand the needs of the public and make investments in publications that truly deserve long-term relevance. VCs will seek out whistleblowers, breakthrough scientists, and breakers of taboos, and make them the next hot startups. Ideamarket requires activists and investors to think more like one another.
 
 ### **Provides an excellent channel for [nonviolent protest](https://medium.com/@harmonylion1/how-to-code-unstoppable-nonviolent-revolutions-3f8eab3916be).** 
 
-Ideamarket is a venue for the public to express confidence in publishers, and for publishers to signal confidence in themselves. Demand that media corporations buy their own tokens, and use our browser extension (coming in the future) to increase the influence of "hard credibility."
+Ideamarket is a venue for the public to express confidence in publishers, and for publishers to signal confidence in themselves. Demand that media corporations periodically match the purchases their audiences make in order to demonstrate good faith.
 
 ### **Defends well against common attacks.** 
 
@@ -128,29 +124,26 @@ A giant corporation makes makes a buy as large as the entire previous market cap
 
 The results of a 51% attack are as follows:
 
-- Instant 90% loss of capital for the attacker
-- Instant 45%+ increase of platform market cap, increasing competition and interest payouts to other leading publishers
+- Instant 2% loss of capital for the attacker
+- Instant 100%+ increase of platform market cap, increasing competition and interest payouts to other leading publishers
 - Despite increased competition, the attacker must survive as a leading token long enough to profit from interest
-- Given high up-front costs, follow-on investment will be largely ideological — if people don’t agree, they won’t invest
 
-A 51% attack is a benefit to the community and a huge risk to the attacker.
-
+A 51% attack is a benefit to the community and a risk to the attacker.
 
 ### Pile-on attack
 
 All investors pile into the top token in order to benefit from permafund interest. Results:
 
-- Instant 90% loss of capital for attackers
-- Attackers must yield 100% on interest to break even, and the top token must stay at the top long enough for this to happen.
-- New investment continues to be ideologically driven, increasing risk and unpredictability
+- Instant 2% loss of capital for attackers
+- As dominance of the top token increases, yield approaches the normal yield from compound.finance. Meanwhile, risk of losing initial capital quickly increases as token price increases. Eventually, every pile-on will become a pump-and-dump.
 
 
 ### Mint P&D 
 
 A scammer mints a new publication and buys the first *n* number of tokens, increasing the buy price and dumping on follow-on investors.
 
-- 90% loss of capital for the attacker, who must 10x the token price to break even
-- 90% risk for follow-on investors means investment will be ideological — investors must agree, or they won't risk their money
+Ideamarket's defense against Mint P&Ds is largely fundamental. In the crypto markets, tokens fundamentals cause price changes based on secret partnerships, announcements, and other information asymmetries. In Ideamarket, fundamentals come exclusively from published content. If people don't expect that content to inspire trust over time when compared with alternatives, they should not invest. There are no secret partnerships or announcements to be duped into buying only for whales to "sell the news."
+
 
 
 ## How to solve fake news
