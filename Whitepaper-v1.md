@@ -12,7 +12,8 @@ Try it: [Ideamarket.io](http://ideamarket.io)
 
 Tips:
 
-* Have both ETH and DAI in your wallet. Payments are made in DAI and need ETH for gas.
+* Requires Portis wallet (portis.io) — will accept Metamask and others soon
+* Have both ETH and DAI in your Portis wallet. Payments are made in DAI and need ETH for gas.
 * It's only possible to submit primary domains (example.xyz), not subdomains or paths.
 
 Notes:
