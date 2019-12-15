@@ -2,7 +2,9 @@
 
 ## Summary
 
-In the same way that fiat currency is only valuable because governments and banks say they are, fiat narratives are true only because media corporations say they are. Ideamarket allows the public to define credibility without relying on media corporations, creating "hard credibility" for the first time in the world. Ideamarket fosters consensus, creates high-quality common knowledge, and eliminates fake news.
+In the same way that fiat currency is only valuable because governments and banks say they are, mainstream narratives are true only because media corporations say they are.
+
+Ideamarket allows the public to define credibility without relying on media corporations, creating "hard credibility" for the first time.
 
 ### Read before using
 
@@ -65,15 +67,15 @@ When seeking narratives, people seek what's **overvalued** (whatever corporate m
 
 Turning narratives into investments changes the way we consume (and produce) information:
 
-### **Fosters ideological unity** by making understanding other viewpoints a financial necessity
+### **Foster ideological unity** by making understanding other viewpoints a financial necessity
 
 ![](https://aboutideamarket.carrd.co/assets/images/image01.jpg?v84933210815751)
 
-### **Undermines propaganda** by moving money (and trust) from platforms that imitate insight to those that truly provide it
+### **Undermine propaganda** by moving money (and trust) from platforms that imitate insight to those that truly provide it
 
 ![](https://aboutideamarket.carrd.co/assets/images/image03.jpg?v84933210815751)
 
-### **Solves fake news** by making credibility extremely expensive to fake
+### **Solve fake news** by making credibility extremely expensive to fake
 
 ![](https://aboutideamarket.carrd.co/assets/images/image08.jpg?v84933210815751)
 
@@ -95,9 +97,9 @@ Proof-of-credibility says, “If there were a superior alternative to current ma
 
 ### **Activist investment thesis.** 
 
-Ideamarket provides a far superior platform for activism compared to political campaigns: 
+Ideamarket provides a superior platform for activism compared to political campaigns: 
 
-![](https://aboutideamarket.carrd.co/assets/images/image07.jpg?v89140430815751)
+![](https://aboutideamarket.carrd.co/assets/images/image07.jpg?v01039202736751)
 
 ### **Permafund guarantees growth.** 
 
