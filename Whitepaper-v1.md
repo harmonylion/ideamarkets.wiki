@@ -207,8 +207,6 @@ Long-term leadership will involve a foundation or a DAO.
 
 ## Team
 
-Founder: Mike Elias
-
 v1.0 was built by talented developers:
 
 * Tommy Cox (front end)
@@ -218,6 +216,8 @@ v1.0 was built by talented developers:
 * Shubham Gupta (bonding curve)
 
 Special thanks to you guys—your hard work and faith brought Ideamarket into existence. Would love to have any or all of you stay on this project into the future.
+
+Founder: Mike Elias
 
 ## Conclusion
 
