@@ -238,6 +238,6 @@ Ideamarket aims to change the incentive landscape for creating common knowledge.
 
 ## Community
 
-**Twitter: http://twitter.com/ideamarkets_**
+**Twitter: http://twitter.com/ideamarkets_/**
 
 **Telegram: [https://t.me/joinchat/GqbLsRWJOEjD_aTKJA96lQ](https://t.me/joinchat/GqbLsRWJOEjD_aTKJA96lQ)**
